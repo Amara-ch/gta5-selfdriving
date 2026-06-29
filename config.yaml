@@ -1,0 +1,14 @@
+capture:
+  region: [0, 0, 1920, 1080]
+  size: [480, 270]
+control:
+  k_cte: 0.40
+  k_head: 1.20
+  eps: 0.001
+  target_speed: 40
+  kp: 0.10
+  ki: 0.01
+  kd: 0.02
+game:
+  steer_center: 16384
+  steer_range: 16384
